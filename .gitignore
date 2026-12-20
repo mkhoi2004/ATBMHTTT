@@ -26,10 +26,27 @@ ENV/
 # Credentials & Secrets
 kaggle.json
 .kaggle/
+.env
 *.env
 .env.*
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+*.mdb
+*.accdb
 
 # Large Datasets & Archives
 *.tar
@@ -43,12 +60,29 @@ kaggle.json
 *.jsonl
 *.parquet
 
-# ML Model Checkpoints (> 10MB)
+# ML Model Checkpoints & Weights
 *.joblib
 *.pkl
 *.pickle
 *.onnx
 *.bin
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.model
+
+# Logs, Build & Temp Files
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+build/
+dist/
+*.egg-info/
 
 # OS & IDE
 Thumbs.db

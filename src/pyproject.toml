@@ -1,0 +1,24 @@
+[project]
+name = "dt081-ember-temporal-drift"
+version = "0.1.0"
+description = "DT081: PE Malware Classification on EMBER with Temporal Split, Calibration, SHAP, and Drift Analysis"
+requires-python = ">=3.10"
+dependencies = [
+    "lightgbm>=4.6.0",
+    "scikit-learn>=1.6.0",
+    "pandas>=2.2.0",
+    "pyarrow>=14.0.0",
+    "numpy>=1.26.0,<2.3.0",
+    "scipy>=1.11.0",
+    "imbalanced-learn>=0.12.0",
+    "shap>=0.46.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
