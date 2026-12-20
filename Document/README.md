@@ -7,7 +7,6 @@ Thư mục này lưu trữ toàn bộ bài báo tham khảo, báo cáo cuối k�
 ```text
 Document/
 ├── README.md
-├── Giai_thich_chi_tiet_tung_slide_DT081.pdf
 ├── Bài báo/
 │   ├── Malware classification through abstract syntax tree and L-moments.pdf
 │   ├── Phat_hien_malware_dua_tren_header_cua_tap_tin_PE_su_dung_Machine_learning_Ver1_0_HaHN.pdf
@@ -22,7 +21,6 @@ Document/
 ## Chi tiết các tài liệu
 
 ### 1. Tài liệu gốc (`Document/`)
-* `Giai_thich_chi_tiet_tung_slide_DT081.pdf` — Ghi chú giải thích chi tiết nội dung từng slide phục vụ trình bày đề tài DT081.
 
 ### 2. Bài báo tham khảo (`Bài báo/`)
 * `Temporal_Degradation_in_Machine_Learning-_Based_Ma.pdf` — Bài báo gốc tiếng Anh về hiện tượng suy giảm hiệu năng theo thời gian trong phát hiện mã độc bằng Machine Learning.
